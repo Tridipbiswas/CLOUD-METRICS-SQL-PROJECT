@@ -1,0 +1,8 @@
+ticket_id,customer_id,created_date,priority,resolution_hours
+1001,1,10/01/2025,High,4
+1002,1,05/02/2025,Medium,8
+1003,2,12/01/2025,Low,24
+1004,3,08/02/2025,High,6
+1005,4,20/01/2025,High,3
+1006,4,11/02/2025,Medium,7
+1007,5,15/02/2025,Low,30

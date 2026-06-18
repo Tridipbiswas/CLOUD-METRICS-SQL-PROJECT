@@ -1,0 +1,6 @@
+subscription_id,customer_id,plan,monthly_fee,start_date
+101,1,Enterprise,1000,15/01/2024
+102,2,Pro,500,10/02/2024
+103,3,Pro,500,01/03/2024
+104,4,Enterprise,1000,15/03/2024
+105,5,Basic,200,20/04/2024
